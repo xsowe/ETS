@@ -1,0 +1,215 @@
+(footprint "OLED_128x64_0.96inch"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "0.96 inch 128x64 I2C OLED Display Module (27.3x27.8mm, 4-pin, M2 mounting holes)")
+	(tags "OLED 128x64 SSD1306 I2C 0.96")
+	(property "Reference" "REF**"
+		(at 3.81 -3 0)
+		(layer "F.SilkS")
+		(uuid "10000000-0000-0000-0000-000000000001")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "OLED_128x64_0.96inch"
+		(at 3.81 28.5 0)
+		(layer "F.Fab")
+		(uuid "10000000-0000-0000-0000-000000000002")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "cc06d458-9548-41b1-ba84-343ebfad777c")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "899e8c6b-e922-4069-bc2f-149ad049b600")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_rect
+		(start -9.84 -1.6)
+		(end 17.46 26.2)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "10000000-0000-0000-0000-000000000003")
+	)
+	(fp_rect
+		(start -7.06 6.8)
+		(end 14.68 17.66)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "10000000-0000-0000-0000-000000000006")
+	)
+	(fp_rect
+		(start -10.1 -1.85)
+		(end 17.72 26.45)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "10000000-0000-0000-0000-000000000004")
+	)
+	(fp_rect
+		(start -8.64 4.5)
+		(end 16.26 21.5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "10000000-0000-0000-0000-000000000005")
+	)
+	(fp_text user "OLED 128x64 (27.3x27.8mm)"
+		(at 3.81 12.23 0)
+		(layer "F.SilkS")
+		(uuid "10000000-0000-0000-0000-000000000007")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "GND"
+		(at 0 1.6 0)
+		(layer "F.SilkS")
+		(uuid "10000000-0000-0000-0000-000000000008")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(fp_text user "VCC"
+		(at 2.54 1.6 0)
+		(layer "F.SilkS")
+		(uuid "10000000-0000-0000-0000-000000000009")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(fp_text user "SCL"
+		(at 5.08 1.6 0)
+		(layer "F.SilkS")
+		(uuid "10000000-0000-0000-0000-000000000010")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(fp_text user "SDA"
+		(at 7.62 1.6 0)
+		(layer "F.SilkS")
+		(uuid "10000000-0000-0000-0000-000000000011")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(pad "" np_thru_hole circle
+		(at -7.84 0.4)
+		(size 2 2)
+		(drill 2)
+		(layers "*.Cu" "*.Mask")
+		(uuid "10000000-0000-0000-0000-000000000016")
+	)
+	(pad "" np_thru_hole circle
+		(at -7.84 24.2)
+		(size 2 2)
+		(drill 2)
+		(layers "*.Cu" "*.Mask")
+		(uuid "10000000-0000-0000-0000-000000000018")
+	)
+	(pad "" np_thru_hole circle
+		(at 15.46 0.4)
+		(size 2 2)
+		(drill 2)
+		(layers "*.Cu" "*.Mask")
+		(uuid "10000000-0000-0000-0000-000000000017")
+	)
+	(pad "" np_thru_hole circle
+		(at 15.46 24.2)
+		(size 2 2)
+		(drill 2)
+		(layers "*.Cu" "*.Mask")
+		(uuid "10000000-0000-0000-0000-000000000019")
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "10000000-0000-0000-0000-000000000012")
+	)
+	(pad "2" thru_hole circle
+		(at 2.54 0)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "10000000-0000-0000-0000-000000000013")
+	)
+	(pad "3" thru_hole circle
+		(at 5.08 0)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "10000000-0000-0000-0000-000000000014")
+	)
+	(pad "4" thru_hole circle
+		(at 7.62 0)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "10000000-0000-0000-0000-000000000015")
+	)
+	(embedded_fonts no)
+)
