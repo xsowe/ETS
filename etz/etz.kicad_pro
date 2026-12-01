@@ -515,50 +515,7 @@
       "version": 4
     },
     "net_colors": null,
-    "netclass_assignments": {
-      "12+": [
-        "Power"
-      ],
-      "3.3+": [
-        "Power"
-      ],
-      "5+": [
-        "Power"
-      ],
-      "GND": [
-        "Power"
-      ],
-      "VM_ACT": [
-        "Power"
-      ],
-      "Net-(D3-K)": [
-        "Power"
-      ],
-      "Net-(U3-M2A)": [
-        "Power"
-      ],
-      "Net-(U3-M2B)": [
-        "Power"
-      ],
-      "Net-(M1--)": [
-        "Power"
-      ],
-      "Net-(U3-M1B)": [
-        "Power"
-      ],
-      "Net-(U4-M2B)": [
-        "Power"
-      ],
-      "Net-(U4-M1B)": [
-        "Power"
-      ],
-      "Net-(M2--)": [
-        "Power"
-      ],
-      "Net-(U4-M2A)": [
-        "Power"
-      ]
-    },
+    "netclass_assignments": null,
     "netclass_patterns": []
   },
   "pcbnew": {
@@ -646,7 +603,7 @@
       "include_excluded_from_bom": true,
       "name": "Default Editing",
       "sort_asc": true,
-      "sort_field": "\u041e\u0431\u043e\u0437\u043d\u0430\u0447\u0435\u043d\u0438\u0435"
+      "sort_field": "Обозначение"
     },
     "connection_grid_size": 50.0,
     "drawing": {
